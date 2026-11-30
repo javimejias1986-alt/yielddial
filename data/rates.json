@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T06:43:29Z",
+  "generated_at": "2026-11-30T20:54:08Z",
   "stale_after_hours": 36,
   "tbill_3m": 4.35,
   "sources": {
@@ -8,13 +8,13 @@
       "as_of": "2026-11-27"
     },
     "aave": {
-      "fetched_at": "2026-11-30T06:43:28Z"
+      "fetched_at": "2026-11-30T20:54:07Z"
     },
     "compound": {
-      "fetched_at": "2026-11-30T06:43:29Z"
+      "fetched_at": "2026-11-30T20:54:08Z"
     },
     "manual": {
-      "fetched_at": "2026-11-30T06:43:29Z"
+      "fetched_at": "2026-11-30T20:54:08Z"
     }
   },
   "curve": {
@@ -56,6 +56,24 @@
   },
   "rows": [
     {
+      "id": "aave-usdc-arbitrum",
+      "name": "Aave v3 USDC (Arbitrum)",
+      "type": "DeFi lending",
+      "apy": 4.89,
+      "yield_basis": "Variable supply APY, base rate (excludes incentive rewards)",
+      "as_of": "2026-11-30",
+      "last_checked": "2026-11-30T20:54:07Z",
+      "source_kind": "live",
+      "source_url": "https://app.aave.com/markets/",
+      "risk_tags": [
+        "smart-contract risk",
+        "variable rate"
+      ],
+      "risk_note": "Lending to onchain borrowers via audited smart contracts; no deposit insurance. Risks: contract bugs, oracle or liquidation problems, USDC depeg. Rate moves with utilisation.",
+      "affiliate_url": "#",
+      "spread_vs_3m": 0.54
+    },
+    {
       "id": "tsy-1y",
       "name": "US Treasury 1-year",
       "type": "Treasury",
@@ -73,24 +91,6 @@
       "spread_vs_3m": 0.26
     },
     {
-      "id": "aave-usdc-arbitrum",
-      "name": "Aave v3 USDC (Arbitrum)",
-      "type": "DeFi lending",
-      "apy": 4.49,
-      "yield_basis": "Variable supply APY, base rate (excludes incentive rewards)",
-      "as_of": "2026-11-30",
-      "last_checked": "2026-11-30T06:43:28Z",
-      "source_kind": "live",
-      "source_url": "https://app.aave.com/markets/",
-      "risk_tags": [
-        "smart-contract risk",
-        "variable rate"
-      ],
-      "risk_note": "Lending to onchain borrowers via audited smart contracts; no deposit insurance. Risks: contract bugs, oracle or liquidation problems, USDC depeg. Rate moves with utilisation.",
-      "affiliate_url": "#",
-      "spread_vs_3m": 0.14
-    },
-    {
       "id": "tsy-6m",
       "name": "US Treasury 6-month",
       "type": "Treasury",
@@ -106,6 +106,24 @@
       "risk_note": "Backed by the full faith and credit of the US government. Rate is locked if held to maturity; selling early can gain or lose. Interest is exempt from state income tax.",
       "affiliate_url": "#",
       "spread_vs_3m": 0.11
+    },
+    {
+      "id": "aave-usdc-base",
+      "name": "Aave v3 USDC (Base)",
+      "type": "DeFi lending",
+      "apy": 4.4,
+      "yield_basis": "Variable supply APY, base rate (excludes incentive rewards)",
+      "as_of": "2026-11-30",
+      "last_checked": "2026-11-30T20:54:07Z",
+      "source_kind": "live",
+      "source_url": "https://app.aave.com/markets/",
+      "risk_tags": [
+        "smart-contract risk",
+        "variable rate"
+      ],
+      "risk_note": "Lending to onchain borrowers via audited smart contracts; no deposit insurance. Risks: contract bugs, oracle or liquidation problems, USDC depeg. Rate moves with utilisation.",
+      "affiliate_url": "#",
+      "spread_vs_3m": 0.05
     },
     {
       "id": "tsy-3m",
@@ -143,24 +161,6 @@
       "spread_vs_3m": -0.08
     },
     {
-      "id": "aave-usdc-base",
-      "name": "Aave v3 USDC (Base)",
-      "type": "DeFi lending",
-      "apy": 4.22,
-      "yield_basis": "Variable supply APY, base rate (excludes incentive rewards)",
-      "as_of": "2026-11-30",
-      "last_checked": "2026-11-30T06:43:28Z",
-      "source_kind": "live",
-      "source_url": "https://app.aave.com/markets/",
-      "risk_tags": [
-        "smart-contract risk",
-        "variable rate"
-      ],
-      "risk_note": "Lending to onchain borrowers via audited smart contracts; no deposit insurance. Risks: contract bugs, oracle or liquidation problems, USDC depeg. Rate moves with utilisation.",
-      "affiliate_url": "#",
-      "spread_vs_3m": -0.13
-    },
-    {
       "id": "cex-kraken-plus",
       "name": "Kraken USDC rewards (Kraken+)",
       "type": "Exchange USDC rewards",
@@ -183,39 +183,39 @@
       "id": "mmf-vmfxx",
       "name": "Vanguard Federal Money Market (VMFXX)",
       "type": "Money-market fund",
-      "apy": 3.95,
+      "apy": 3.93,
       "yield_basis": "7-day SEC yield",
-      "as_of": "2026-11-20",
-      "last_checked": "2026-11-23",
+      "as_of": "2026-11-27",
+      "last_checked": "2026-11-30",
       "source_kind": "manual",
       "source_url": "https://investor.vanguard.com/investment-products/mutual-funds/profile/vmfxx",
-      "source_note": "Read from the data feed behind Vanguard's own VMFXX profile page (investor.vanguard.com/vmf/api/0033/yields, 'SEC 7-Day Average Income Yield Net Of Expenses', daily, as of 11/20/2026).",
+      "source_note": "Read from the data feed behind Vanguard's own VMFXX profile page (investor.vanguard.com/vmf/api/0033/yields, 'SEC 7-Day Average Income Yield Net Of Expenses', daily, as of 11/27/2026).",
       "risk_tags": [
         "fund risk",
         "variable rate"
       ],
       "risk_note": "Government money-market fund. Not FDIC-insured and not a bank deposit; yield moves daily with short-term rates.",
       "affiliate_url": "#",
-      "spread_vs_3m": -0.4
+      "spread_vs_3m": -0.42
     },
     {
       "id": "mmf-swvxx",
       "name": "Schwab Prime Advantage Money Fund (SWVXX)",
       "type": "Money-market fund",
-      "apy": 3.77,
+      "apy": 3.81,
       "yield_basis": "7-day yield (with waivers)",
-      "as_of": "2026-11-20",
-      "last_checked": "2026-11-23",
+      "as_of": "2026-11-27",
+      "last_checked": "2026-11-30",
       "source_kind": "manual",
       "source_url": "https://www.schwabassetmanagement.com/products/swvxx",
-      "source_note": "Read from Schwab Asset Management fund page (as of 11/20/2026; 3.77% without waivers).",
+      "source_note": "Read from Schwab Asset Management fund page (as of 11/27/2026; 3.80% without waivers).",
       "risk_tags": [
         "fund risk",
         "variable rate"
       ],
       "risk_note": "Prime money-market fund: holds some corporate paper, so slightly more credit risk than a government fund. Not FDIC-insured.",
       "affiliate_url": "#",
-      "spread_vs_3m": -0.58
+      "spread_vs_3m": -0.54
     },
     {
       "id": "cex-coinbase-one",
@@ -240,58 +240,58 @@
       "id": "mmf-snsxx",
       "name": "Schwab U.S. Treasury Money Fund (SNSXX)",
       "type": "Money-market fund",
-      "apy": 3.72,
+      "apy": 3.75,
       "yield_basis": "7-day yield",
-      "as_of": "2026-11-20",
-      "last_checked": "2026-11-23",
+      "as_of": "2026-11-27",
+      "last_checked": "2026-11-30",
       "source_kind": "manual",
       "source_url": "https://www.schwabassetmanagement.com/products/snsxx",
-      "source_note": "Read from Schwab Asset Management fund page (as of 11/20/2026; 3.72% without waivers).",
+      "source_note": "Read from Schwab Asset Management fund page (as of 11/27/2026; 3.74% without waivers).",
       "risk_tags": [
         "fund risk",
         "variable rate"
       ],
       "risk_note": "Holds only US Treasuries, so interest is generally state-tax exempt. Still a fund, not a deposit; yield changes daily.",
       "affiliate_url": "#",
-      "spread_vs_3m": -0.63
+      "spread_vs_3m": -0.6
     },
     {
       "id": "mmf-sprxx",
       "name": "Fidelity Money Market (SPRXX)",
       "type": "Money-market fund",
-      "apy": 3.65,
+      "apy": 3.68,
       "yield_basis": "7-day yield",
-      "as_of": "2026-11-20",
-      "last_checked": "2026-11-23",
+      "as_of": "2026-11-27",
+      "last_checked": "2026-11-30",
       "source_kind": "manual",
       "source_url": "https://fundresearch.fidelity.com/mutual-funds/summary/31617H201",
-      "source_note": "Read from Fidelity's fund research page (7-Day Yield, as of 11/20/2026).",
+      "source_note": "Read from Fidelity's fund research page (7-Day Yield, as of 11/27/2026).",
       "risk_tags": [
         "fund risk",
         "variable rate"
       ],
       "risk_note": "Prime money-market fund: holds some corporate paper, so slightly more credit risk than a government fund. Not FDIC-insured.",
       "affiliate_url": "#",
-      "spread_vs_3m": -0.7
+      "spread_vs_3m": -0.67
     },
     {
       "id": "mmf-spaxx",
       "name": "Fidelity Government Money Market (SPAXX)",
       "type": "Money-market fund",
-      "apy": 3.58,
+      "apy": 3.62,
       "yield_basis": "7-day yield",
-      "as_of": "2026-11-20",
-      "last_checked": "2026-11-23",
+      "as_of": "2026-11-27",
+      "last_checked": "2026-11-30",
       "source_kind": "manual",
       "source_url": "https://fundresearch.fidelity.com/mutual-funds/performance-and-risk/31617H102",
-      "source_note": "Read from Fidelity's fund research page (7-Day Yield, as of 11/20/2026).",
+      "source_note": "Read from Fidelity's fund research page (7-Day Yield, as of 11/27/2026).",
       "risk_tags": [
         "fund risk",
         "variable rate"
       ],
       "risk_note": "Government money-market fund and the default cash sweep at Fidelity. Not FDIC-insured; yield changes daily.",
       "affiliate_url": "#",
-      "spread_vs_3m": -0.77
+      "spread_vs_3m": -0.73
     },
     {
       "id": "aave-usdc-optimism",
@@ -300,7 +300,7 @@
       "apy": 3.36,
       "yield_basis": "Variable supply APY, base rate (excludes incentive rewards)",
       "as_of": "2026-11-30",
-      "last_checked": "2026-11-30T06:43:28Z",
+      "last_checked": "2026-11-30T20:54:07Z",
       "source_kind": "live",
       "source_url": "https://app.aave.com/markets/",
       "risk_tags": [
@@ -315,10 +315,10 @@
       "id": "compound-usdc-base",
       "name": "Compound v3 USDC (Base)",
       "type": "DeFi lending",
-      "apy": 3.29,
-      "yield_basis": "On-chain supply rate (APR 3.24%) shown as APY, daily compounding; excludes COMP rewards",
+      "apy": 3.27,
+      "yield_basis": "On-chain supply rate (APR 3.22%) shown as APY, daily compounding; excludes COMP rewards",
       "as_of": "2026-11-30",
-      "last_checked": "2026-11-30T06:43:28Z",
+      "last_checked": "2026-11-30T20:54:07Z",
       "source_kind": "live",
       "source_url": "https://app.compound.finance/markets/usdc-basemainnet",
       "risk_tags": [
@@ -327,16 +327,16 @@
       ],
       "risk_note": "Lending to onchain borrowers via Compound v3 smart contracts; no deposit insurance. Risks: contract bugs, oracle or liquidation problems, USDC depeg. Rate moves with utilisation.",
       "affiliate_url": "#",
-      "spread_vs_3m": -1.06
+      "spread_vs_3m": -1.08
     },
     {
       "id": "aave-usdc-ethereum",
       "name": "Aave v3 USDC (Ethereum)",
       "type": "DeFi lending",
-      "apy": 3.08,
+      "apy": 3.07,
       "yield_basis": "Variable supply APY, base rate (excludes incentive rewards)",
       "as_of": "2026-11-30",
-      "last_checked": "2026-11-30T06:43:28Z",
+      "last_checked": "2026-11-30T20:54:07Z",
       "source_kind": "live",
       "source_url": "https://app.aave.com/markets/",
       "risk_tags": [
@@ -345,16 +345,16 @@
       ],
       "risk_note": "Lending to onchain borrowers via audited smart contracts; no deposit insurance. Risks: contract bugs, oracle or liquidation problems, USDC depeg. Rate moves with utilisation.",
       "affiliate_url": "#",
-      "spread_vs_3m": -1.27
+      "spread_vs_3m": -1.28
     },
     {
       "id": "compound-usdc-ethereum",
       "name": "Compound v3 USDC (Ethereum)",
       "type": "DeFi lending",
-      "apy": 3.02,
-      "yield_basis": "On-chain supply rate (APR 2.98%) shown as APY, daily compounding; excludes COMP rewards",
+      "apy": 3.0,
+      "yield_basis": "On-chain supply rate (APR 2.95%) shown as APY, daily compounding; excludes COMP rewards",
       "as_of": "2026-11-30",
-      "last_checked": "2026-11-30T06:43:28Z",
+      "last_checked": "2026-11-30T20:54:07Z",
       "source_kind": "live",
       "source_url": "https://app.compound.finance/markets/usdc-mainnet",
       "risk_tags": [
@@ -363,16 +363,16 @@
       ],
       "risk_note": "Lending to onchain borrowers via Compound v3 smart contracts; no deposit insurance. Risks: contract bugs, oracle or liquidation problems, USDC depeg. Rate moves with utilisation.",
       "affiliate_url": "#",
-      "spread_vs_3m": -1.33
+      "spread_vs_3m": -1.35
     },
     {
       "id": "compound-usdc-arbitrum",
       "name": "Compound v3 USDC (Arbitrum)",
       "type": "DeFi lending",
-      "apy": 2.63,
+      "apy": 2.62,
       "yield_basis": "On-chain supply rate (APR 2.59%) shown as APY, daily compounding; excludes COMP rewards",
       "as_of": "2026-11-30",
-      "last_checked": "2026-11-30T06:43:28Z",
+      "last_checked": "2026-11-30T20:54:07Z",
       "source_kind": "live",
       "source_url": "https://app.compound.finance/markets/usdc-arb",
       "risk_tags": [
@@ -381,7 +381,7 @@
       ],
       "risk_note": "Lending to onchain borrowers via Compound v3 smart contracts; no deposit insurance. Risks: contract bugs, oracle or liquidation problems, USDC depeg. Rate moves with utilisation.",
       "affiliate_url": "#",
-      "spread_vs_3m": -1.72
+      "spread_vs_3m": -1.73
     },
     {
       "id": "cex-kraken-free",
