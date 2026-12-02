@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T10:18:26Z",
+  "generated_at": "2026-12-02T17:25:32Z",
   "stale_after_hours": 36,
   "tbill_3m": 4.32,
   "sources": {
@@ -14,7 +14,7 @@
       "fetched_at": "2026-12-02T10:18:26Z"
     },
     "manual": {
-      "fetched_at": "2026-12-02T10:18:26Z"
+      "fetched_at": "2026-12-02T17:25:32Z"
     }
   },
   "curve": {
@@ -403,5 +403,7 @@
       "spread_vs_3m": -2.32
     }
   ],
-  "errors": []
+  "errors": [
+    "treasury: HTTP Error 404: Not Found"
+  ]
 }
