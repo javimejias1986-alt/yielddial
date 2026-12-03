@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T17:25:32Z",
+  "generated_at": "2026-12-03T14:38:43Z",
   "stale_after_hours": 36,
   "tbill_3m": 4.32,
   "sources": {
@@ -8,13 +8,13 @@
       "as_of": "2026-11-30"
     },
     "aave": {
-      "fetched_at": "2026-12-02T10:18:26Z"
+      "fetched_at": "2026-12-03T14:38:42Z"
     },
     "compound": {
-      "fetched_at": "2026-12-02T10:18:26Z"
+      "fetched_at": "2026-12-03T14:38:43Z"
     },
     "manual": {
-      "fetched_at": "2026-12-02T17:25:32Z"
+      "fetched_at": "2026-12-03T14:38:43Z"
     }
   },
   "curve": {
@@ -59,10 +59,10 @@
       "id": "aave-usdc-arbitrum",
       "name": "Aave v3 USDC (Arbitrum)",
       "type": "DeFi lending",
-      "apy": 5.56,
+      "apy": 8.47,
       "yield_basis": "Variable supply APY, base rate (excludes incentive rewards)",
-      "as_of": "2026-12-02",
-      "last_checked": "2026-12-02T10:18:26Z",
+      "as_of": "2026-12-03",
+      "last_checked": "2026-12-03T14:38:42Z",
       "source_kind": "live",
       "source_url": "https://app.aave.com/markets/",
       "risk_tags": [
@@ -71,25 +71,7 @@
       ],
       "risk_note": "Lending to onchain borrowers via audited smart contracts; no deposit insurance. Risks: contract bugs, oracle or liquidation problems, USDC depeg. Rate moves with utilisation.",
       "affiliate_url": "#",
-      "spread_vs_3m": 1.24
-    },
-    {
-      "id": "aave-usdc-optimism",
-      "name": "Aave v3 USDC (Optimism)",
-      "type": "DeFi lending",
-      "apy": 4.7,
-      "yield_basis": "Variable supply APY, base rate (excludes incentive rewards)",
-      "as_of": "2026-12-02",
-      "last_checked": "2026-12-02T10:18:26Z",
-      "source_kind": "live",
-      "source_url": "https://app.aave.com/markets/",
-      "risk_tags": [
-        "smart-contract risk",
-        "variable rate"
-      ],
-      "risk_note": "Lending to onchain borrowers via audited smart contracts; no deposit insurance. Risks: contract bugs, oracle or liquidation problems, USDC depeg. Rate moves with utilisation.",
-      "affiliate_url": "#",
-      "spread_vs_3m": 0.38
+      "spread_vs_3m": 4.15
     },
     {
       "id": "tsy-1y",
@@ -107,24 +89,6 @@
       "risk_note": "Backed by the full faith and credit of the US government. Rate is locked if held to maturity; selling early can gain or lose. Interest is exempt from state income tax.",
       "affiliate_url": "#",
       "spread_vs_3m": 0.32
-    },
-    {
-      "id": "aave-usdc-base",
-      "name": "Aave v3 USDC (Base)",
-      "type": "DeFi lending",
-      "apy": 4.56,
-      "yield_basis": "Variable supply APY, base rate (excludes incentive rewards)",
-      "as_of": "2026-12-02",
-      "last_checked": "2026-12-02T10:18:26Z",
-      "source_kind": "live",
-      "source_url": "https://app.aave.com/markets/",
-      "risk_tags": [
-        "smart-contract risk",
-        "variable rate"
-      ],
-      "risk_note": "Lending to onchain borrowers via audited smart contracts; no deposit insurance. Risks: contract bugs, oracle or liquidation problems, USDC depeg. Rate moves with utilisation.",
-      "affiliate_url": "#",
-      "spread_vs_3m": 0.24
     },
     {
       "id": "tsy-6m",
@@ -177,6 +141,24 @@
       "risk_note": "Backed by the full faith and credit of the US government. Rate is locked if held to maturity; selling early can gain or lose. Interest is exempt from state income tax.",
       "affiliate_url": "#",
       "spread_vs_3m": -0.04
+    },
+    {
+      "id": "aave-usdc-base",
+      "name": "Aave v3 USDC (Base)",
+      "type": "DeFi lending",
+      "apy": 4.12,
+      "yield_basis": "Variable supply APY, base rate (excludes incentive rewards)",
+      "as_of": "2026-12-03",
+      "last_checked": "2026-12-03T14:38:42Z",
+      "source_kind": "live",
+      "source_url": "https://app.aave.com/markets/",
+      "risk_tags": [
+        "smart-contract risk",
+        "variable rate"
+      ],
+      "risk_note": "Lending to onchain borrowers via audited smart contracts; no deposit insurance. Risks: contract bugs, oracle or liquidation problems, USDC depeg. Rate moves with utilisation.",
+      "affiliate_url": "#",
+      "spread_vs_3m": -0.2
     },
     {
       "id": "cex-kraken-plus",
@@ -236,24 +218,6 @@
       "spread_vs_3m": -0.51
     },
     {
-      "id": "aave-usdc-ethereum",
-      "name": "Aave v3 USDC (Ethereum)",
-      "type": "DeFi lending",
-      "apy": 3.79,
-      "yield_basis": "Variable supply APY, base rate (excludes incentive rewards)",
-      "as_of": "2026-12-02",
-      "last_checked": "2026-12-02T10:18:26Z",
-      "source_kind": "live",
-      "source_url": "https://app.aave.com/markets/",
-      "risk_tags": [
-        "smart-contract risk",
-        "variable rate"
-      ],
-      "risk_note": "Lending to onchain borrowers via audited smart contracts; no deposit insurance. Risks: contract bugs, oracle or liquidation problems, USDC depeg. Rate moves with utilisation.",
-      "affiliate_url": "#",
-      "spread_vs_3m": -0.53
-    },
-    {
       "id": "cex-coinbase-one",
       "name": "Coinbase USDC rewards (Coinbase One)",
       "type": "Exchange USDC rewards",
@@ -290,6 +254,24 @@
       "risk_note": "Holds only US Treasuries, so interest is generally state-tax exempt. Still a fund, not a deposit; yield changes daily.",
       "affiliate_url": "#",
       "spread_vs_3m": -0.57
+    },
+    {
+      "id": "aave-usdc-ethereum",
+      "name": "Aave v3 USDC (Ethereum)",
+      "type": "DeFi lending",
+      "apy": 3.68,
+      "yield_basis": "Variable supply APY, base rate (excludes incentive rewards)",
+      "as_of": "2026-12-03",
+      "last_checked": "2026-12-03T14:38:42Z",
+      "source_kind": "live",
+      "source_url": "https://app.aave.com/markets/",
+      "risk_tags": [
+        "smart-contract risk",
+        "variable rate"
+      ],
+      "risk_note": "Lending to onchain borrowers via audited smart contracts; no deposit insurance. Risks: contract bugs, oracle or liquidation problems, USDC depeg. Rate moves with utilisation.",
+      "affiliate_url": "#",
+      "spread_vs_3m": -0.64
     },
     {
       "id": "mmf-sprxx",
@@ -333,10 +315,10 @@
       "id": "compound-usdc-base",
       "name": "Compound v3 USDC (Base)",
       "type": "DeFi lending",
-      "apy": 3.4,
-      "yield_basis": "On-chain supply rate (APR 3.34%) shown as APY, daily compounding; excludes COMP rewards",
-      "as_of": "2026-12-02",
-      "last_checked": "2026-12-02T10:18:26Z",
+      "apy": 2.99,
+      "yield_basis": "On-chain supply rate (APR 2.95%) shown as APY, daily compounding; excludes COMP rewards",
+      "as_of": "2026-12-03",
+      "last_checked": "2026-12-03T14:38:42Z",
       "source_kind": "live",
       "source_url": "https://app.compound.finance/markets/usdc-basemainnet",
       "risk_tags": [
@@ -345,34 +327,34 @@
       ],
       "risk_note": "Lending to onchain borrowers via Compound v3 smart contracts; no deposit insurance. Risks: contract bugs, oracle or liquidation problems, USDC depeg. Rate moves with utilisation.",
       "affiliate_url": "#",
-      "spread_vs_3m": -0.92
+      "spread_vs_3m": -1.33
     },
     {
-      "id": "compound-usdc-ethereum",
-      "name": "Compound v3 USDC (Ethereum)",
+      "id": "aave-usdc-optimism",
+      "name": "Aave v3 USDC (Optimism)",
       "type": "DeFi lending",
-      "apy": 3.04,
-      "yield_basis": "On-chain supply rate (APR 3.00%) shown as APY, daily compounding; excludes COMP rewards",
-      "as_of": "2026-12-02",
-      "last_checked": "2026-12-02T10:18:26Z",
+      "apy": 2.98,
+      "yield_basis": "Variable supply APY, base rate (excludes incentive rewards)",
+      "as_of": "2026-12-03",
+      "last_checked": "2026-12-03T14:38:42Z",
       "source_kind": "live",
-      "source_url": "https://app.compound.finance/markets/usdc-mainnet",
+      "source_url": "https://app.aave.com/markets/",
       "risk_tags": [
         "smart-contract risk",
         "variable rate"
       ],
-      "risk_note": "Lending to onchain borrowers via Compound v3 smart contracts; no deposit insurance. Risks: contract bugs, oracle or liquidation problems, USDC depeg. Rate moves with utilisation.",
+      "risk_note": "Lending to onchain borrowers via audited smart contracts; no deposit insurance. Risks: contract bugs, oracle or liquidation problems, USDC depeg. Rate moves with utilisation.",
       "affiliate_url": "#",
-      "spread_vs_3m": -1.28
+      "spread_vs_3m": -1.34
     },
     {
       "id": "compound-usdc-arbitrum",
       "name": "Compound v3 USDC (Arbitrum)",
       "type": "DeFi lending",
-      "apy": 2.62,
-      "yield_basis": "On-chain supply rate (APR 2.59%) shown as APY, daily compounding; excludes COMP rewards",
-      "as_of": "2026-12-02",
-      "last_checked": "2026-12-02T10:18:26Z",
+      "apy": 2.76,
+      "yield_basis": "On-chain supply rate (APR 2.72%) shown as APY, daily compounding; excludes COMP rewards",
+      "as_of": "2026-12-03",
+      "last_checked": "2026-12-03T14:38:42Z",
       "source_kind": "live",
       "source_url": "https://app.compound.finance/markets/usdc-arb",
       "risk_tags": [
@@ -381,7 +363,25 @@
       ],
       "risk_note": "Lending to onchain borrowers via Compound v3 smart contracts; no deposit insurance. Risks: contract bugs, oracle or liquidation problems, USDC depeg. Rate moves with utilisation.",
       "affiliate_url": "#",
-      "spread_vs_3m": -1.7
+      "spread_vs_3m": -1.56
+    },
+    {
+      "id": "compound-usdc-ethereum",
+      "name": "Compound v3 USDC (Ethereum)",
+      "type": "DeFi lending",
+      "apy": 2.58,
+      "yield_basis": "On-chain supply rate (APR 2.55%) shown as APY, daily compounding; excludes COMP rewards",
+      "as_of": "2026-12-03",
+      "last_checked": "2026-12-03T14:38:42Z",
+      "source_kind": "live",
+      "source_url": "https://app.compound.finance/markets/usdc-mainnet",
+      "risk_tags": [
+        "smart-contract risk",
+        "variable rate"
+      ],
+      "risk_note": "Lending to onchain borrowers via Compound v3 smart contracts; no deposit insurance. Risks: contract bugs, oracle or liquidation problems, USDC depeg. Rate moves with utilisation.",
+      "affiliate_url": "#",
+      "spread_vs_3m": -1.74
     },
     {
       "id": "cex-kraken-free",
@@ -403,7 +403,5 @@
       "spread_vs_3m": -2.32
     }
   ],
-  "errors": [
-    "treasury: HTTP Error 404: Not Found"
-  ]
+  "errors": []
 }
