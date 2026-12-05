@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-05T02:17:58Z",
+  "generated_at": "2026-12-05T03:38:01Z",
   "stale_after_hours": 36,
   "tbill_3m": 4.34,
   "sources": {
     "treasury": {
-      "fetched_at": "2026-12-04T11:01:59Z",
+      "fetched_at": "2026-12-05T03:38:01Z",
       "as_of": "2026-12-03"
     },
     "aave": {
@@ -14,7 +14,7 @@
       "fetched_at": "2026-12-05T02:17:58Z"
     },
     "manual": {
-      "fetched_at": "2026-12-05T02:17:58Z"
+      "fetched_at": "2026-12-05T03:38:01Z"
     }
   },
   "curve": {
@@ -62,7 +62,7 @@
       "apy": 4.71,
       "yield_basis": "Par yield (bond-equivalent) from Treasury daily curve",
       "as_of": "2026-12-03",
-      "last_checked": "2026-12-04T11:01:59Z",
+      "last_checked": "2026-12-05T03:38:01Z",
       "source_kind": "live",
       "source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve",
       "risk_tags": [
@@ -79,7 +79,7 @@
       "apy": 4.52,
       "yield_basis": "Par yield (bond-equivalent) from Treasury daily curve",
       "as_of": "2026-12-03",
-      "last_checked": "2026-12-04T11:01:59Z",
+      "last_checked": "2026-12-05T03:38:01Z",
       "source_kind": "live",
       "source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve",
       "risk_tags": [
@@ -96,7 +96,7 @@
       "apy": 4.34,
       "yield_basis": "Par yield (bond-equivalent) from Treasury daily curve",
       "as_of": "2026-12-03",
-      "last_checked": "2026-12-04T11:01:59Z",
+      "last_checked": "2026-12-05T03:38:01Z",
       "source_kind": "live",
       "source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve",
       "risk_tags": [
@@ -113,7 +113,7 @@
       "apy": 4.29,
       "yield_basis": "Par yield (bond-equivalent) from Treasury daily curve",
       "as_of": "2026-12-03",
-      "last_checked": "2026-12-04T11:01:59Z",
+      "last_checked": "2026-12-05T03:38:01Z",
       "source_kind": "live",
       "source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve",
       "risk_tags": [
