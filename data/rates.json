@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T03:03:01Z",
+  "generated_at": "2026-12-07T08:46:51Z",
   "stale_after_hours": 36,
   "tbill_3m": 4.34,
   "sources": {
@@ -14,7 +14,7 @@
       "fetched_at": "2026-12-07T03:03:01Z"
     },
     "manual": {
-      "fetched_at": "2026-12-07T03:03:01Z"
+      "fetched_at": "2026-12-07T08:46:51Z"
     }
   },
   "curve": {
@@ -147,39 +147,58 @@
       "id": "mmf-vmfxx",
       "name": "Vanguard Federal Money Market (VMFXX)",
       "type": "Money-market fund",
-      "apy": 3.93,
+      "apy": 3.95,
       "yield_basis": "7-day SEC yield",
-      "as_of": "2026-11-27",
-      "last_checked": "2026-11-30",
+      "as_of": "2026-12-04",
+      "last_checked": "2026-12-07",
       "source_kind": "manual",
       "source_url": "https://investor.vanguard.com/investment-products/mutual-funds/profile/vmfxx",
-      "source_note": "Read from the data feed behind Vanguard's own VMFXX profile page (investor.vanguard.com/vmf/api/0033/yields, 'SEC 7-Day Average Income Yield Net Of Expenses', daily, as of 11/27/2026).",
+      "source_note": "Read from the data feed behind Vanguard's own VMFXX profile page (investor.vanguard.com/vmf/api/0033/yields, 'SEC 7-Day Average Income Yield Net Of Expenses', daily, as of 12/04/2026).",
       "risk_tags": [
         "fund risk",
         "variable rate"
       ],
       "risk_note": "Government money-market fund. Not FDIC-insured and not a bank deposit; yield moves daily with short-term rates.",
       "affiliate_url": "#",
-      "spread_vs_3m": -0.41
+      "spread_vs_3m": -0.39
     },
     {
       "id": "mmf-swvxx",
       "name": "Schwab Prime Advantage Money Fund (SWVXX)",
       "type": "Money-market fund",
-      "apy": 3.81,
+      "apy": 3.83,
       "yield_basis": "7-day yield (with waivers)",
-      "as_of": "2026-11-27",
-      "last_checked": "2026-11-30",
+      "as_of": "2026-12-04",
+      "last_checked": "2026-12-07",
       "source_kind": "manual",
       "source_url": "https://www.schwabassetmanagement.com/products/swvxx",
-      "source_note": "Read from Schwab Asset Management fund page (as of 11/27/2026; 3.80% without waivers).",
+      "source_note": "Read from Schwab Asset Management fund page (as of 12/04/2026; 3.83% without waivers).",
       "risk_tags": [
         "fund risk",
         "variable rate"
       ],
       "risk_note": "Prime money-market fund: holds some corporate paper, so slightly more credit risk than a government fund. Not FDIC-insured.",
       "affiliate_url": "#",
-      "spread_vs_3m": -0.53
+      "spread_vs_3m": -0.51
+    },
+    {
+      "id": "mmf-snsxx",
+      "name": "Schwab U.S. Treasury Money Fund (SNSXX)",
+      "type": "Money-market fund",
+      "apy": 3.77,
+      "yield_basis": "7-day yield",
+      "as_of": "2026-12-04",
+      "last_checked": "2026-12-07",
+      "source_kind": "manual",
+      "source_url": "https://www.schwabassetmanagement.com/products/snsxx",
+      "source_note": "Read from Schwab Asset Management fund page (as of 12/04/2026; 3.77% without waivers).",
+      "risk_tags": [
+        "fund risk",
+        "variable rate"
+      ],
+      "risk_note": "Holds only US Treasuries, so interest is generally state-tax exempt. Still a fund, not a deposit; yield changes daily.",
+      "affiliate_url": "#",
+      "spread_vs_3m": -0.57
     },
     {
       "id": "cex-coinbase-one",
@@ -201,61 +220,42 @@
       "spread_vs_3m": -0.59
     },
     {
-      "id": "mmf-snsxx",
-      "name": "Schwab U.S. Treasury Money Fund (SNSXX)",
-      "type": "Money-market fund",
-      "apy": 3.75,
-      "yield_basis": "7-day yield",
-      "as_of": "2026-11-27",
-      "last_checked": "2026-11-30",
-      "source_kind": "manual",
-      "source_url": "https://www.schwabassetmanagement.com/products/snsxx",
-      "source_note": "Read from Schwab Asset Management fund page (as of 11/27/2026; 3.74% without waivers).",
-      "risk_tags": [
-        "fund risk",
-        "variable rate"
-      ],
-      "risk_note": "Holds only US Treasuries, so interest is generally state-tax exempt. Still a fund, not a deposit; yield changes daily.",
-      "affiliate_url": "#",
-      "spread_vs_3m": -0.59
-    },
-    {
       "id": "mmf-sprxx",
       "name": "Fidelity Money Market (SPRXX)",
       "type": "Money-market fund",
-      "apy": 3.68,
+      "apy": 3.72,
       "yield_basis": "7-day yield",
-      "as_of": "2026-11-27",
-      "last_checked": "2026-11-30",
+      "as_of": "2026-12-04",
+      "last_checked": "2026-12-07",
       "source_kind": "manual",
       "source_url": "https://fundresearch.fidelity.com/mutual-funds/summary/31617H201",
-      "source_note": "Read from Fidelity's fund research page (7-Day Yield, as of 11/27/2026).",
+      "source_note": "Read from Fidelity's fund research page (7-Day Yield, as of 12/04/2026).",
       "risk_tags": [
         "fund risk",
         "variable rate"
       ],
       "risk_note": "Prime money-market fund: holds some corporate paper, so slightly more credit risk than a government fund. Not FDIC-insured.",
       "affiliate_url": "#",
-      "spread_vs_3m": -0.66
+      "spread_vs_3m": -0.62
     },
     {
       "id": "mmf-spaxx",
       "name": "Fidelity Government Money Market (SPAXX)",
       "type": "Money-market fund",
-      "apy": 3.62,
+      "apy": 3.65,
       "yield_basis": "7-day yield",
-      "as_of": "2026-11-27",
-      "last_checked": "2026-11-30",
+      "as_of": "2026-12-04",
+      "last_checked": "2026-12-07",
       "source_kind": "manual",
       "source_url": "https://fundresearch.fidelity.com/mutual-funds/performance-and-risk/31617H102",
-      "source_note": "Read from Fidelity's fund research page (7-Day Yield, as of 11/27/2026).",
+      "source_note": "Read from Fidelity's fund research page (7-Day Yield, as of 12/04/2026).",
       "risk_tags": [
         "fund risk",
         "variable rate"
       ],
       "risk_note": "Government money-market fund and the default cash sweep at Fidelity. Not FDIC-insured; yield changes daily.",
       "affiliate_url": "#",
-      "spread_vs_3m": -0.72
+      "spread_vs_3m": -0.69
     },
     {
       "id": "aave-usdc-ethereum",
