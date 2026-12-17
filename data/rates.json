@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-16T22:05:05Z",
+  "generated_at": "2026-12-17T02:21:06Z",
   "stale_after_hours": 36,
   "tbill_3m": 4.39,
   "sources": {
     "treasury": {
-      "fetched_at": "2026-12-16T09:49:28Z",
-      "as_of": "2026-12-15"
+      "fetched_at": "2026-12-17T02:21:06Z",
+      "as_of": "2026-12-16"
     },
     "aave": {
       "fetched_at": "2026-12-16T22:05:04Z"
@@ -14,11 +14,11 @@
       "fetched_at": "2026-12-16T22:05:05Z"
     },
     "manual": {
-      "fetched_at": "2026-12-16T22:05:05Z"
+      "fetched_at": "2026-12-17T02:21:06Z"
     }
   },
   "curve": {
-    "as_of": "2026-12-15",
+    "as_of": "2026-12-16",
     "points": [
       {
         "label": "1M",
@@ -34,23 +34,23 @@
       },
       {
         "label": "1Y",
-        "yield": 4.67
+        "yield": 4.69
       },
       {
         "label": "2Y",
-        "yield": 4.67
+        "yield": 4.71
       },
       {
         "label": "5Y",
-        "yield": 4.66
+        "yield": 4.73
       },
       {
         "label": "10Y",
-        "yield": 4.84
+        "yield": 4.9
       },
       {
         "label": "30Y",
-        "yield": 5.24
+        "yield": 5.3
       }
     ]
   },
@@ -59,10 +59,10 @@
       "id": "tsy-1y",
       "name": "US Treasury 1-year",
       "type": "Treasury",
-      "apy": 4.67,
+      "apy": 4.69,
       "yield_basis": "Par yield (bond-equivalent) from Treasury daily curve",
-      "as_of": "2026-12-15",
-      "last_checked": "2026-12-16T09:49:28Z",
+      "as_of": "2026-12-16",
+      "last_checked": "2026-12-17T02:21:06Z",
       "source_kind": "live",
       "source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve",
       "risk_tags": [
@@ -70,7 +70,7 @@
       ],
       "risk_note": "Backed by the full faith and credit of the US government. Rate is locked if held to maturity; selling early can gain or lose. Interest is exempt from state income tax.",
       "affiliate_url": "#",
-      "spread_vs_3m": 0.28
+      "spread_vs_3m": 0.3
     },
     {
       "id": "tsy-6m",
@@ -78,8 +78,8 @@
       "type": "Treasury",
       "apy": 4.58,
       "yield_basis": "Par yield (bond-equivalent) from Treasury daily curve",
-      "as_of": "2026-12-15",
-      "last_checked": "2026-12-16T09:49:28Z",
+      "as_of": "2026-12-16",
+      "last_checked": "2026-12-17T02:21:06Z",
       "source_kind": "live",
       "source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve",
       "risk_tags": [
@@ -95,8 +95,8 @@
       "type": "Treasury",
       "apy": 4.39,
       "yield_basis": "Par yield (bond-equivalent) from Treasury daily curve",
-      "as_of": "2026-12-15",
-      "last_checked": "2026-12-16T09:49:28Z",
+      "as_of": "2026-12-16",
+      "last_checked": "2026-12-17T02:21:06Z",
       "source_kind": "live",
       "source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve",
       "risk_tags": [
@@ -112,8 +112,8 @@
       "type": "Treasury",
       "apy": 4.3,
       "yield_basis": "Par yield (bond-equivalent) from Treasury daily curve",
-      "as_of": "2026-12-15",
-      "last_checked": "2026-12-16T09:49:28Z",
+      "as_of": "2026-12-16",
+      "last_checked": "2026-12-17T02:21:06Z",
       "source_kind": "live",
       "source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve",
       "risk_tags": [
