@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T04:12:33Z",
+  "generated_at": "2026-12-29T09:12:04Z",
   "stale_after_hours": 36,
   "tbill_3m": 4.5,
   "sources": {
@@ -8,13 +8,13 @@
       "as_of": "2026-12-28"
     },
     "aave": {
-      "fetched_at": "2026-12-29T00:29:04Z"
+      "fetched_at": "2026-12-29T09:12:03Z"
     },
     "compound": {
-      "fetched_at": "2026-12-29T00:29:05Z"
+      "fetched_at": "2026-12-29T09:12:04Z"
     },
     "manual": {
-      "fetched_at": "2026-12-29T04:12:33Z"
+      "fetched_at": "2026-12-29T09:12:04Z"
     }
   },
   "curve": {
@@ -261,10 +261,10 @@
       "id": "aave-usdc-base",
       "name": "Aave v3 USDC (Base)",
       "type": "DeFi lending",
-      "apy": 3.65,
+      "apy": 3.67,
       "yield_basis": "Variable supply APY, base rate (excludes incentive rewards)",
       "as_of": "2026-12-29",
-      "last_checked": "2026-12-29T00:29:04Z",
+      "last_checked": "2026-12-29T09:12:03Z",
       "source_kind": "live",
       "source_url": "https://app.aave.com/markets/",
       "risk_tags": [
@@ -273,7 +273,7 @@
       ],
       "risk_note": "Lending to onchain borrowers via audited smart contracts; no deposit insurance. Risks: contract bugs, oracle or liquidation problems, USDC depeg. Rate moves with utilisation.",
       "affiliate_url": "#",
-      "spread_vs_3m": -0.85
+      "spread_vs_3m": -0.83
     },
     {
       "id": "aave-usdc-ethereum",
@@ -282,7 +282,7 @@
       "apy": 3.58,
       "yield_basis": "Variable supply APY, base rate (excludes incentive rewards)",
       "as_of": "2026-12-29",
-      "last_checked": "2026-12-29T00:29:04Z",
+      "last_checked": "2026-12-29T09:12:03Z",
       "source_kind": "live",
       "source_url": "https://app.aave.com/markets/",
       "risk_tags": [
@@ -297,10 +297,10 @@
       "id": "aave-usdc-arbitrum",
       "name": "Aave v3 USDC (Arbitrum)",
       "type": "DeFi lending",
-      "apy": 3.28,
+      "apy": 3.26,
       "yield_basis": "Variable supply APY, base rate (excludes incentive rewards)",
       "as_of": "2026-12-29",
-      "last_checked": "2026-12-29T00:29:04Z",
+      "last_checked": "2026-12-29T09:12:03Z",
       "source_kind": "live",
       "source_url": "https://app.aave.com/markets/",
       "risk_tags": [
@@ -309,7 +309,7 @@
       ],
       "risk_note": "Lending to onchain borrowers via audited smart contracts; no deposit insurance. Risks: contract bugs, oracle or liquidation problems, USDC depeg. Rate moves with utilisation.",
       "affiliate_url": "#",
-      "spread_vs_3m": -1.22
+      "spread_vs_3m": -1.24
     },
     {
       "id": "compound-usdc-ethereum",
@@ -318,7 +318,7 @@
       "apy": 2.86,
       "yield_basis": "On-chain supply rate (APR 2.82%) shown as APY, daily compounding; excludes COMP rewards",
       "as_of": "2026-12-29",
-      "last_checked": "2026-12-29T00:29:04Z",
+      "last_checked": "2026-12-29T09:12:03Z",
       "source_kind": "live",
       "source_url": "https://app.compound.finance/markets/usdc-mainnet",
       "risk_tags": [
@@ -334,9 +334,9 @@
       "name": "Compound v3 USDC (Base)",
       "type": "DeFi lending",
       "apy": 2.82,
-      "yield_basis": "On-chain supply rate (APR 2.79%) shown as APY, daily compounding; excludes COMP rewards",
+      "yield_basis": "On-chain supply rate (APR 2.78%) shown as APY, daily compounding; excludes COMP rewards",
       "as_of": "2026-12-29",
-      "last_checked": "2026-12-29T00:29:04Z",
+      "last_checked": "2026-12-29T09:12:03Z",
       "source_kind": "live",
       "source_url": "https://app.compound.finance/markets/usdc-basemainnet",
       "risk_tags": [
@@ -351,10 +351,10 @@
       "id": "aave-usdc-optimism",
       "name": "Aave v3 USDC (Optimism)",
       "type": "DeFi lending",
-      "apy": 2.49,
+      "apy": 2.48,
       "yield_basis": "Variable supply APY, base rate (excludes incentive rewards)",
       "as_of": "2026-12-29",
-      "last_checked": "2026-12-29T00:29:04Z",
+      "last_checked": "2026-12-29T09:12:03Z",
       "source_kind": "live",
       "source_url": "https://app.aave.com/markets/",
       "risk_tags": [
@@ -363,7 +363,7 @@
       ],
       "risk_note": "Lending to onchain borrowers via audited smart contracts; no deposit insurance. Risks: contract bugs, oracle or liquidation problems, USDC depeg. Rate moves with utilisation.",
       "affiliate_url": "#",
-      "spread_vs_3m": -2.01
+      "spread_vs_3m": -2.02
     },
     {
       "id": "cex-kraken-free",
@@ -391,7 +391,7 @@
       "apy": 1.92,
       "yield_basis": "On-chain supply rate (APR 1.90%) shown as APY, daily compounding; excludes COMP rewards",
       "as_of": "2026-12-29",
-      "last_checked": "2026-12-29T00:29:04Z",
+      "last_checked": "2026-12-29T09:12:03Z",
       "source_kind": "live",
       "source_url": "https://app.compound.finance/markets/usdc-arb",
       "risk_tags": [
